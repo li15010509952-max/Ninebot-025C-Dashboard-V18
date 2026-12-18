@@ -1,6 +1,6 @@
 # 九号TFT仪表025c系列测试固件
 
-当前版本：V21
+当前版本：V22
 
 > [!CAUTION]
 > **未经实车测试。仅完成部分 QEMU 模拟验证，请勿将本测试包视为可安全刷入的正式固件。**
@@ -8,10 +8,15 @@
 
 ## 下载
 
-- `Ninebot_025C_V21_Dashboard_QEMU_ONLY.bin`：展示版。
-- `Ninebot_025C_V21_DEMO_Dashboard_QEMU_ONLY.bin`：独立开关演示版，仅用于模拟器；开关只改变本地显示，重启后重置，不控制车辆。
+- `Ninebot_025C_V22_40FPS_QEMU_ONLY.bin`：V22，当前版本。
+- `Ninebot_025C_V21_Dashboard_QEMU_ONLY.bin`：V21 展示版。
+- `Ninebot_025C_V21_DEMO_Dashboard_QEMU_ONLY.bin`：V21 独立开关演示版，仅用于模拟器；开关只改变本地显示，重启后重置，不控制车辆。
 
-两个 BIN 均未经实车刷写验证，文件名中的 QEMU_ONLY 表示模拟器用途。SHA-256 见仓库根目录 `SHA256.txt`，也可以直接在 Releases 页面下载。
+以上 BIN 均未经实车刷写验证，文件名中的 QEMU_ONLY 表示模拟器用途。SHA-256 见仓库根目录 `SHA256.txt`，也可以直接在 Releases 页面下载。
+
+## V22 更新内容
+
+- 在 V21 版本的基础上大幅增加刷新率。
 
 ## V21 更新内容
 
@@ -49,6 +54,11 @@ GIF 从 V21 展示版模拟器帧缓冲连续采样，保留采样帧顺序和�
 QEMU 中检查了挡位切换、功率与光轨、二级菜单、故障提示与详情、主题切换。实车刷写、实际导航视频流、全部故障、性能及车辆控制均未验证。
 
 ## 历史版本
+
+### V21
+
+- `Ninebot_025C_V21_Dashboard_QEMU_ONLY.bin`、`Ninebot_025C_V21_DEMO_Dashboard_QEMU_ONLY.bin`（仓库根目录及 [v21 Release](https://github.com/li15010509952-max/Ninebot-TFT-025C-Test-Firmware/releases/tag/v21) 均可下载）
+- V21 的更新内容与模拟器实录见上方「V21 更新内容」和「模拟器实录」部分。
 
 ### V18
 
