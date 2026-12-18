@@ -1,4 +1,6 @@
-# Ninebot 025C 仪表 V21
+# 九号TFT仪表025c系列测试固件
+
+当前版本：V21
 
 > [!CAUTION]
 > **未经实车测试。仅完成部分 QEMU 模拟验证，请勿将本测试包视为可安全刷入的正式固件。**
@@ -23,8 +25,7 @@
 
 ## 模拟器实录
 
-> [!CAUTION]
->**画面来自模拟器模拟，可能与实际有些不同，请以实际为准。**
+**画面来自模拟器模拟，可能与实际有些不同，请以实际为准。**
 
 GIF 从 V21 展示版模拟器帧缓冲连续采样，保留采样帧顺序和近似显示时长，未绘制补间帧。模拟器运行速度、采样频率和 GIF 调色会影响观看效果，不能据此推断实车帧率。
 
@@ -51,7 +52,7 @@ QEMU 中检查了挡位切换、功率与光轨、二级菜单、故障提示与
 
 ### V18
 
-- `Ninebot_025C_V18_Dashboard_QEMU_ONLY.bin`（仓库根目录及 [v18 Release](https://github.com/li15010509952-max/Ninebot-025C-Dashboard-V18/releases/tag/v18) 均可下载，SHA-256 `4F74AB790A8FA8EE6B1D60A1400F87C1FC64B69E4ACF1F33135BEB269993F661`）
+- `Ninebot_025C_V18_Dashboard_QEMU_ONLY.bin`（仓库根目录及 [v18 Release](https://github.com/li15010509952-max/Ninebot-TFT-025C-Test-Firmware/releases/tag/v18) 均可下载，SHA-256 `4F74AB790A8FA8EE6B1D60A1400F87C1FC64B69E4ACF1F33135BEB269993F661`）
 - V18 的模拟器截图在 `screenshots/` 文件夹。
 - V18 刷入 M395C MAX 上，系统正常开机，但有不少的 bug，建议您更新至最新版本。
 
